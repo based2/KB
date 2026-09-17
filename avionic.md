@@ -222,7 +222,7 @@ https://www.wbtv.com/2023/06/28/plane-lands-charlotte-douglas-international-airp
 
 https://arstechnica.com/cars/2023/03/united-airlines-reveals-first-evtol-passenger-route-starting-in-2025/
 
-https://www.lofiatc.com/?icao=kmth
+https://finalapproach.fm/?icao=KORD (lofiatc.com successor — ATC recorded in person, per-airport albums)
 > https://news.ycombinator.com/item?id=35583228
 
 https://www.faa.gov/airport-design-challenge
@@ -235,7 +235,6 @@ https://www.elidourado.com/p/50-years-supersonic-ban
 
 https://kottke.org/13/11/plane-landstakes-off-in-only-20-feet
 
-https://www.lofiatc.com/?icao=panc
 
 https://news.ycombinator.com/item?id=34895061
 
