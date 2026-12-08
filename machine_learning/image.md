@@ -142,7 +142,7 @@ https://deepfloyd.ai/deepfloyd-if
 https://research.nvidia.com/labs/par/Perfusion/
 > https://news.ycombinator.com/item?id=37020620
 
-https://stablediffusionweb.com/PixArt-alpha#ai-art-generator
+https://yeri.ai/PixArt-alpha#ai-art-generator
 > https://news.ycombinator.com/item?id=38254386
 
 https://blog.research.google/2024/01/mobilediffusion-rapid-text-to-image.html
